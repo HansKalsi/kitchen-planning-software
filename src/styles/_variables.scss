@@ -1,0 +1,18 @@
+// Shared SCSS variables for the kitchen planner
+
+$header-height: 56px;
+$panel-width: 320px;
+$panel-collapsed-width: 0px;
+
+$color-grid-minor: #eef1f3;
+$color-grid-major: #d8dee3;
+$color-wall: #2c3036;
+$color-room-fill: #fbfcfd;
+$color-pipe: #f59f00;
+$color-pipe-collision: #e03131;
+$color-object: #74c0fc;
+$color-object-stroke: #1c7ed6;
+$color-object-bad: #e03131;
+$color-selected: #12b886;
+
+$shadow-panel: 0 0 0 1px rgba(0, 0, 0, 0.04), 0 4px 14px rgba(0, 0, 0, 0.06);
